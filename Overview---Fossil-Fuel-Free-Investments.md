@@ -28,4 +28,5 @@ I want to try and work out whether I need to merge some pensions.
 ### D) What does it mean when I put it together?
 I need to then consider whether A) is met and then how I minimise C) and maximise B) subject to the criteria in A).
 
-### E) Once A-D are in place I will look at forecasts and possible income in retirement and identify adjustments needed.
+### E) Then what?
+Once A-D are in place I will look at forecasts and possible income in retirement and identify adjustments needed.
