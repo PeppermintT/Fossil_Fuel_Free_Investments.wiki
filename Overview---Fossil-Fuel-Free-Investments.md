@@ -1,4 +1,6 @@
-I have pensions and stocks and shares ISAs. I have invested them in the most ESG, sustainable way possible - I think.
+I have pensions and stocks and shares ISAs. I have invested them in the most ESG, sustainable way possible - I think. However, this is a minefield and 
+worth revisitng. I can re-use coffee cups, carrier bags and cycle everywhere forever - £50k as a pension investment can outdo all that good in no time. 
+We can't ignore the hard stuff!
 
 ## My investment objectives 
 
